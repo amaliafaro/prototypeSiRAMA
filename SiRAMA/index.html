@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Desain Aplikasi SiRAMA</title>
+  <style>
+    /* ====== GLOBAL STYLE ====== */
+    body {
+      font-family: "Poppins", system-ui, sans-serif;
+      background: #f4f6f9;
+      color: #1e293b;
+      padding: 32px;
+      margin: 0;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 32px;
+      border-radius: 16px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 40px;
+      color: #0f172a;
+      font-size: 2rem;
+    }
+
+    /* ====== LIST STYLE ====== */
+    ol {
+      counter-reset: item;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 32px;
+      list-style: none;
+      padding: 0;
+    }
+
+    li.item {
+      counter-increment: item;
+      background: #f9fafb;
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    li.item:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    /* ====== TITLE + NUMBER ====== */
+    .title::before {
+      content: counter(item) ". ";
+      font-weight: 600;
+      color: #2563eb;
+    }
+
+    .title {
+      font-weight: 600;
+      font-size: 1.1rem;
+      margin-bottom: 10px;
+      color: #0f172a;
+      text-align: center;
+    }
+
+    /* ====== IMAGE ====== */
+    img.design {
+      width: 100%;
+      height: 320px;
+      object-fit: contain;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+      display: block;
+      margin: 0 auto 12px;
+      background: #fff;
+    }
+
+    /* ====== INNER LIST (STEP) ====== */
+    ul {
+      text-align: left;
+      margin: 0;
+      padding-left: 24px;
+    }
+
+    ul li {
+      margin-bottom: 6px;
+      font-size: 0.95rem;
+      color: #334155;
+    }
+
+    ul li::marker {
+      color: #2563eb;
+      font-weight: bold;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 16px;
+      }
+      .container {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Desain Aplikasi SiRAMA</h1>
+    <ol>
+      <li class="item">
+        <div class="title">Landing Page</div>
+        <img class="design" src="images/Landing Page.png" alt="Landing Page" />
+      </li>
+
+      <li class="item">
+        <div class="title">Halaman Login Mahasiswa</div>
+        <img class="design" src="images/Login Mahasiswa.png" alt="Login Mahasiswa" />
+        <ul>
+          <li>Masukan Email Anda</li>
+          <li>Masukan Password</li>
+          <li>Klik Tombol Login</li>
+        </ul>
+      </li>
+
+      <li class="item">
+        <div class="title">Halaman Login Admin</div>
+        <img class="design" src="images/Login Admin.png" alt="Login Admin" />
+        <ul>
+          <li>Masukan Email Anda</li>
+          <li>Masukan Password</li>
+          <li>Klik Tombol Login</li>
+        </ul>
+      </li>
+
+      <li class="item">
+        <div class="title">Halaman Daftar Mahasiswa</div>
+        <img class="design" src="images/Daftar Mahasiswa.png" alt="Daftar Mahasiswa" />
+        <ul>
+          <li>Masukan Nama Lengkap Anda</li>
+          <li>Masukan NIM Anda</li>
+          <li>Masukan Email Anda</li>
+          <li>Masukan Kata Sandi Anda</li>
+          <li>Konfirmasi Kata Sandi</li>
+          <li>Klik Daftar</li>
+        </ul>
+      </li>
+
+      <li class="item">
+        <div class="title">Daftar Admin</div>
+        <img class="design" src="images/Daftar Admin.png" alt="Daftar Admin" />
+      </li>
+
+      <li class="item">
+        <div class="title">Layanan Surat</div>
+        <img class="design" src="images/Layanan Surat.png" alt="Layanan Surat" />
+      </li>
+
+      <li class="item">
+        <div class="title">Pendaftaran Mahasiswa 1</div>
+        <img class="design" src="images/Pendaftaran Asrama 1.png" alt="Pendaftaran Mahasiswa 1" />
+      </li>
+
+       <li class="item">
+        <div class="title">Pendaftaran Mahasiswa 2</div>
+        <img class="design" src="images/Pendaftaran Asrama 2.png" alt="Pendaftaran Mahasiswa 2" />
+      </li>
+
+       <li class="item">
+        <div class="title">Pendaftaran Mahasiswa 3</div>
+        <img class="design" src="images/Pendaftaran Asrama 3.png" alt="Pendaftaran Mahasiswa 3" />
+      </li>
+
+       <li class="item">
+        <div class="title">Pendaftaran Mahasiswa 4</div>
+        <img class="design" src="images/Pendaftaran Asrama 4.png" alt="Pendaftaran Mahasiswa 4" />
+      </li>
+
+       <li class="item">
+        <div class="title">Pengaturan Profile</div>
+        <img class="design" src="images/Pengaturan Profile.png" alt="Pengaturan Profile" />
+      </li>
+
+      <li class="item">
+        <div class="title">Dashboard Mahasiswa</div>
+        <img class="design" src="images/Dashboard Mahasiswa.png" alt="Dashboard Mahasiswa" />
+      </li>
+
+      <li class="item">
+        <div class="title">Manajemen Kamar</div>
+        <img class="design" src="images/Manajemen Kamar.png" alt="Manajemen Kamar" />
+      </li>
+
+      <li class="item">
+        <div class="title">Manajemen Mahasiswa</div>
+        <img class="design" src="images/Manajemen Mahasiswa.png" alt="Manajemen Mahasiswa" />
+      </li>
+
+      <li class="item">
+        <div class="title">Manajemen Status Kamar</div>
+        <img class="design" src="images/Manajemen Status Kamar.png" alt="Manajemen Status Kamar" />
+      </li>
+
+      <li class="item">
+        <div class="title">Riwayat Pembayaran</div>
+        <img class="design" src="images/Riwayat Pembayaran.png" alt="Riwayat Pembayaran" />
+      </li>
+
+      <li class="item">
+        <div class="title">Pembayaran Mahasiswa</div>
+        <img class="design" src="images/Pembayaran Mahasiswa.png" alt="Pembayaran Mahasiswa" />
+      </li>
+
+      <li class="item">
+        <div class="title">Notifkasi</div>
+        <img class="design" src="images/Notifikasi.png" alt="Notifikasi" />
+      </li>
+
+      <li class="item">
+        <div class="title">Direktori Kontak</div>
+        <img class="design" src="images/Direktori Kontak.png" alt="Direktori Kontak" />
+      </li>
+
+      <li class="item">
+        <div class="title">Keluhan dan Saran</div>
+        <img class="design" src="images/Keluhan dan Saran.png" alt="Keluhan dan Saran" />
+      </li>
+
+      <li class="item">
+        <div class="title">Buat Pengumuman Admin</div>
+        <img class="design" src="images/Buat Pengumuman Admin.png" alt="Buat Pengumuman Admin" />
+      </li>
+
+      <li class="item">
+        <div class="title">Informasi Asrama</div>
+        <img class="design" src="images/Informasi Asrama.png" alt="Informasi Asrama" />
+      </li>
+
+      <li class="item">
+        <div class="title">Presensi</div>
+        <img class="design" src="images/Presensi.png" alt="Presensi" />
+      </li>
+
+      <li class="item">
+        <div class="title">Kalender Kegiatan</div>
+        <img class="design" src="images/Kalender Kegiatan.png" alt="Kalender Kegiatan" />
+      </li>
+
+      <li class="item">
+        <div class="title">Riwayat Aktivitas</div>
+        <img class="design" src="images/Riwayat Aktivitas.png" alt="Riwayat Aktivitas" />
+      </li>
+    </ol>
+  </div>
+</body>
+</html>
